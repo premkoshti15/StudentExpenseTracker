@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#080c16"/>
+    </linearGradient>
+    <linearGradient id="border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="45%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="orbit" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="60%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <rect x="2.5" y="2.5" width="43" height="43" rx="13" fill="url(#bg)" stroke="url(#border)" stroke-width="1.5"/>
+  <ellipse cx="24" cy="27" rx="13.5" ry="10.5" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="1.1" stroke-dasharray="2 3" transform="rotate(-12 24 27)"/>
+  <path d="M 12 33 C 15 39, 31 39, 37 31 C 40 26, 38 19, 31 17" fill="none" stroke="url(#orbit)" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="24" cy="27" r="2.2" fill="#ffffff"/>
+  <line x1="24" y1="27" x2="19" y2="23" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
+  <line x1="24" y1="27" x2="31" y2="22" stroke="#fbbf24" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="24,8 37,14 24,20 11,14" fill="url(#gold)" stroke="#fef08a" stroke-width="0.8"/>
+  <polygon points="11,14 24,20 24,21.5 11,15.5" fill="#d97706"/>
+  <polygon points="37,14 24,20 24,21.5 37,15.5" fill="#b45309"/>
+  <path d="M 17 18 V 21 C 17 23.8 24 25.8 24 25.8 C 24 25.8 31 23.8 31 21 V 18" fill="none" stroke="#fbbf24" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="24" cy="14" r="1.4" fill="#fef08a"/>
+  <path d="M 24 14 Q 16 14 11 15.5 Q 8 18 8 22" fill="none" stroke="#fde047" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="8" cy="22.5" r="1.5" fill="#f59e0b" stroke="#fef08a" stroke-width="0.6"/>
+  <path d="M 37 7.5 L 38 9 L 40 10 L 38 11 L 37 12.5 L 36 11 L 34 10 L 36 9 Z" fill="#38bdf8"/>
+</svg>

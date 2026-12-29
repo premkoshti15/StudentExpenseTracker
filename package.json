@@ -1,0 +1,21 @@
+{
+  "name": "student-expense-tracker",
+  "version": "1.0.0",
+  "description": "Full-Stack MERN Student Expense Tracker with Student and Admin Panels",
+  "scripts": {
+    "start": "node run-app.js",
+    "dev": "node run-app.js",
+    "backend": "cd backend && npm run dev",
+    "frontend": "cd frontend && npm start",
+    "build:frontend": "cd frontend && npm run build"
+  },
+  "keywords": [
+    "react",
+    "node",
+    "express",
+    "mongodb",
+    "expense-tracker"
+  ],
+  "author": "",
+  "license": "ISC"
+}
